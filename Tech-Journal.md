@@ -35,21 +35,21 @@ ShredOS - Linux distro for wiping drives
 
 
 Motherboard - The thing that holds all the hardware
-> 24 pin power input
-> CPU sockets
-> RAM slots
-> Heatsinks
-> VRM (voltage regulator module)
-> SATA ports (for hard drives)
-> SSD slots
-> IO (input/output) panel
-> PSI slots (slot reserved for GPU’s)
-> Battery (silver disk)
-> Front panel header (for audio)
-> Chipset covered by a heatsink and has an invisible connection to the CPU (controls excess to the CPU or external devices)
-> Most peripherals and input devices do not need high bandwidth, so they are not required to be close to the chipset
-> Tracers are the thin or wide lines. The wider the line the more bandwidth is needed. Like tiny little wires and if disrupted what they are connected to   cannot function properly
-> Built in shut down if the temperature of the motherboard gets too hot
+ - 24 pin power input
+ - CPU sockets
+ - RAM slots
+ - Heatsinks
+ - VRM (voltage regulator module)
+ - SATA ports (for hard drives)
+ - SSD slots
+ - IO (input/output) panel
+ - PSI slots (slot reserved for GPU’s)
+ - Battery (silver disk)
+ - Front panel header (for audio)
+ - Chipset covered by a heatsink and has an invisible connection to the CPU (controls excess to the CPU or external devices)
+ - Most peripherals and input devices do not need high bandwidth, so they are not required to be close to the chipset
+ - Tracers are the thin or wide lines. The wider the line the more bandwidth is needed. Like tiny little wires and if disrupted what they are connected to cannot function properly
+ - Built in shut down if the temperature of the motherboard gets too hot
 
 
 ***
@@ -57,24 +57,24 @@ Motherboard - The thing that holds all the hardware
 
 Processes -a  running instance on a program
 Program - a file with executable instructions
-> Windows typically executables .exe extension
-> Linux elf binary
-> You have parent and child processors
-> Parent process spawns a child process, killing the parent the child still runs
-> Process => OS
-> Process ID aka PID (process ID)
-> Parent process (PPID)
-> OS => Page Table (OS keeps track of what's in memory) 0x2328423
-> Resources it needs which are Handles (files, devices, network sockets, etc, it needs)
-> Security Context (permissions)
-> When a file is deleted or the OS isn't running there is no protection (except encryption) stopping the files from being viewed or accessed.
+ - Windows typically executables .exe extension
+ - Linux elf binary
+ - You have parent and child processors
+ - Parent process spawns a child process, killing the parent the child still runs
+ - Process => OS
+ - Process ID aka PID (process ID)
+ - Parent process (PPID)
+ - OS => Page Table (OS keeps track of what's in memory) 0x2328423
+ - Resources it needs which are Handles (files, devices, network sockets, etc, it needs)
+ - Security Context (permissions)
+ - When a file is deleted or the OS isn't running there is no protection (except encryption) stopping the files from being viewed or accessed.
 Thread - used to provide access to and from other resources on the system
-> Kept track of via TID
-> Threads are not to be accessed by different programs
+ - Kept track of via TID
+ - Threads are not to be accessed by different programs
 Process Allocation - (20ms) (Quantum Time)
-> How much time a process has to run on a computer
-> Quantum Time = maximum time it has to run on the CPU
-> Affinity determines which core
-> Priority changes how much extra time a process gets on the CPU
+ - How much time a process has to run on a computer
+ - Quantum Time = maximum time it has to run on the CPU
+ - Affinity determines which core
+ - Priority changes how much extra time a process gets on the CPU
 Swapping - copying between RAM and disk
-> When your computer needs more space in RAM, that is unavailable, it checks for idle processors and moves those to disk (windows the pagefile.sys file). That becomes noticeable when physical RAM becomes full and your OS starts swapping and moving data back and forth.
+ - When your computer needs more space in RAM, that is unavailable, it checks for idle processors and moves those to disk (windows the pagefile.sys file). That becomes noticeable when physical RAM becomes full and your OS starts swapping and moving data back and forth.
